@@ -30,3 +30,5 @@ Python · Java · Machine Learning · Data Analysis · SQL · Excel · Power BI 
 ## SCM Roadmap
 
 Supply chain analytics is my secondary focus today. My roadmap: strengthen SCM fundamentals, complete relevant certifications, and apply them through Project APEX and future projects — gradually making supply chain a more primary part of my AI & software work as my expertise grows.
+
+-Portfolio: [harshavanth07.github.io](https://harshavanth07.github.io/)
